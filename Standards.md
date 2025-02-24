@@ -1,0 +1,7 @@
+- Use typed Python
+- PEP8 style compliant
+- write docstrings using [Google format](https://github.com/NilsJPWerner/autoDocstring/blob/HEAD/docs/google.md)
+- write sufficient unittests
+- follow [git commit message convention](<https://www.conventionalcommits.org/en/v1.0.0/>)
+- use proper logging
+- write for cli usage with Typer
